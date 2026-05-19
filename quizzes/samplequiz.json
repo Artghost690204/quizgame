@@ -1,0 +1,10 @@
+{
+  "question": "Mi Magyarország fővárosa?",
+  "answers": [
+    "Debrecen",
+    "Budapest",
+    "Szeged",
+    "Pécs"
+  ],
+  "correct": 1
+}

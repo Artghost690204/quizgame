@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Host</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Host Panel</h1>
+    <input
+    type="text"
+    id="hostNameInput"
+    placeholder="Host neve">
+
+    <button id="createRoomBtn">
+        Create Room
+    </button>
+
+    <h2 id="roomCode"></h2>
+
+    <button id="startBtn">
+    Start Game
+    </button>
+    
+    <ul id="playerList"></ul>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/host.js"></script>
+
+</body>
+</html>
